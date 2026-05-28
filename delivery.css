@@ -1,0 +1,16 @@
+.container{
+    max-width: 1536px;
+    margin: 0 auto;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*--------------------------------header-----------------------*/
+
+.header-delivery{
+    display: flex;
+    align-items: center;
+}
