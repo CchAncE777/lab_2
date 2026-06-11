@@ -9,6 +9,7 @@
     max-width: 1536px;
     margin: 0 auto;
 }
+
 .flex{
     display: flex;
     justify-content: space-between;
@@ -22,18 +23,37 @@
     border-radius: 4px;
 }
 
+.font_36{
+    font-size: 36px;
+}
+
+.font_30{
+    font-size: 30px;
+}
+
 .font_24{
     font-size: 24px;
 }
 
-.font_16{
-    font-size: 16px;
+.font_20{
+    font-size: 20px;
 }
 
 .font_18{
     font-size: 18px;
 }
 
+.font_16{
+    font-size: 16px;
+}
+
+.font_14{
+    font-size: 14px;
+}
+
+.text-center{
+    text-align: center;
+}
 /*--------------------------------header-----------------------*/
 
 .header-delivery{
@@ -69,3 +89,115 @@
     direction: rtl;
 }
 
+/*--------------------------------header-----------------------*/
+
+/*--------------------------------main-----------------------*/
+
+/*--------------------------------Calculator-------------------------------*/
+
+.white-square{
+    background-color: white;
+    max-width: 756px;
+    width: 100%;
+    max-height: 548px;
+    border-radius: 16px;
+    margin-left: 24px;
+    margin-top: 74px;
+}
+
+.highlighter1{
+    background-color: #E5E7EB;
+    margin: 0 auto;
+    width: 100%;
+}
+
+h1{
+    margin: 72px 24px 12px 0;
+    max-width: 756px;
+}
+
+h2{
+    margin: 24px 0 16px 0;
+}
+
+.p-width{
+    max-width: 756px;
+    margin-bottom: 16px;
+}
+
+.first-calc-input{
+    width: 472px;
+    padding: 12px;
+    color: #9CA3AF;
+    border-color: #111827;
+    border-width: 2px;
+    border-radius: 4px;
+    margin: 28px 0 24px 0;   
+}
+
+.calc-input{
+    padding: 12px;
+    color: #9CA3AF;
+    border-color: #111827;
+    border-width: 2px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.delivery-img{
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+.calc-container{
+    max-width: 496px;
+    margin: 0 auto;
+}
+
+.text-container{
+    max-width: 358px;
+    margin: 0 auto
+}
+
+.money-button-violet{
+    padding: 10px 183px;
+    margin-top: 12px;
+}
+
+/*--------------------------------Calculator-------------------------------*/
+
+/*--------------------------------advantages-------------------------------*/
+
+h3{
+    margin-top: 72px;
+}
+
+.photo-group{
+    margin: 59.33px 23.33px 59.8px 35.33px;
+}
+
+.photo-package{
+    margin: 59.33px 23.33px 59.33px 72px;
+}
+
+.photo-car{
+    margin: 82px 12px 82px 72px;
+}
+
+.photo-win{
+
+}
+
+.photo-monik{
+
+}
+
+.photo-shop{
+
+}
+
+.text-advanrages-last{
+    margin-right: 24px;
+}
+
+/*--------------------------------advantages-------------------------------*/
